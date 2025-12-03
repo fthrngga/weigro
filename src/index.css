@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tambahan agar tampilan mobile terasa seperti 'App' bukan web biasa */
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+  overscroll-behavior-y: none; /* Mencegah pull-to-refresh default browser */
+}

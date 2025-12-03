@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[dev]
+  framework = "vite"
+  targetPort = 5173    # Netlify akan mencari Vite di sini
+  port = 8888          # Netlify akan berjalan di sini
+  publish = "dist"
+  autoLaunch = false
